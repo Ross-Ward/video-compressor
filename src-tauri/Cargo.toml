@@ -1,0 +1,16 @@
+[package]
+name = "video-compressor"
+version = "0.1.0"
+edition = "2021"
+description = "Video Compressor — Foundry Tools desktop app"
+authors = ["Ross Ward"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[[bin]]
+name = "video-compressor"
+path = "src/main.rs"
